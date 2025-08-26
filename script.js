@@ -229,7 +229,14 @@ var x = 'omar'
 var x = 'omar'
 var x = 'omar'
 var x = "omar";
-
+var num1 = 32
+var num1 = 32
+var num1 = 32
+var num1 = 32
+var num1 = 32
+var num1 = 32
+var num1 = 32
+var num1 = 32;
 
 
 
