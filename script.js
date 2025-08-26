@@ -223,6 +223,12 @@
 // // alert(sum(x, y, z));
 // console.log(sum(x , y , z));
 
+var x = 'omar'
+var x = 'omar'
+var x = 'omar'
+var x = 'omar'
+var x = 'omar'
+var x = "omar";
 
 
 
